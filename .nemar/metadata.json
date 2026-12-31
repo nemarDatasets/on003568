@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mood induction in MDD and healthy adolescents",
-  "description": "This dataset contains magnetoencephalography (MEG) and structural MRI data from adolescents with major depressive disorder and healthy controls performing a monetary gambling mood induction task (task-mmi3), along with a 10-minute resting-state scan. It supports a pre-registered analysis of the electrophysiological correlates of mood and reward dynamics. Task data are pre-processed with bad channels and segments marked, and anatomical MRIs are defaced with co-registered fiducial coordinates.",
-  "methods_description": "MEG was recorded during a monetary gambling mood induction task and a 10-minute resting-state scan in the same session. Task data were annotated for bad channels and bad segments (motion > 5 mm or noise artifacts). Structural MRIs were defaced and fiducial coordinates co-registered.",
+  "description": "This dataset contains magnetoencephalography (MEG) and structural MRI data from adolescents with major depressive disorder and healthy controls performing a monetary gambling mood induction task, plus a 10-minute resting-state scan from the same session. It supports a pre-registered analysis of electrophysiological correlates of mood and reward dynamics. Task data are pre-processed with bad channels and bad segments marked, and anatomical MRIs are defaced with co-registered fiducial coordinates.",
+  "methods_description": "MEG was recorded during a monetary gambling mood induction task (task-mmi3) and a 10-minute resting-state scan in the same session. Task data were pre-processed to mark bad channels and bad segments (motion > 5 mm or noise artifacts). Structural MRIs were defaced, with co-registered fiducial coordinates in the anatomical JSON files.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
